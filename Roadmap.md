@@ -25,3 +25,4 @@
   2. Create shared components (i.e., header/footer)
   3. 
 ### Style
+  1. 
