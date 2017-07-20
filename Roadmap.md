@@ -1,10 +1,24 @@
 # Back end
-* Build the API
+### Build the API
   1. Finalize schemas
   2. Develop method to get streamer data from Twitch and store
   3. Step three
-* Server Side Support for Clean URLs
+### Server side authentication
+  1. 
+### Server side support for clean URLs
   1. Step one
   2. Step two
 # Front end
-1. Step one
+### Create temporary page(s) to consume API
+  1. Create a temporary home page
+  2. Create a component that will contain the fetch/display logic
+  3. Implement fetch logic
+  4. Implement display logic
+### Plan out the design
+  1. Create mock-ups of each page
+  2. Make a plan for routing
+  3. 
+### Style Pages
+  1. Create all the pages and their routing
+  2. Create shared components (i.e., header/footer)
+  3. 
