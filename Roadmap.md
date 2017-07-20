@@ -9,7 +9,7 @@
   1. Step one
   2. Step two
 # Front end
-### Create temporary page(s) to consume API
+### Create temporary page(s)/component(s) to consume API
   1. Create a temporary home page
   2. Create a component that will contain the fetch/display logic
   3. Implement fetch logic
@@ -18,7 +18,10 @@
   1. Create mock-ups of each page
   2. Make a plan for routing
   3. 
-### Style Pages
+### Client side authentication
+  1. 
+### Create and style real React pages/components
   1. Create all the pages and their routing
   2. Create shared components (i.e., header/footer)
   3. 
+### Style
