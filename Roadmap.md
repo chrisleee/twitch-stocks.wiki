@@ -1,3 +1,5 @@
+If you're part of the team then feel free to edit this page.
+
 # Back end
 ### Build the API
   1. Finalize schemas
