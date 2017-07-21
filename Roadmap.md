@@ -3,8 +3,11 @@ If you're part of the team then feel free to edit this page.
 # Back end
 ### Build the API
   1. Finalize schemas
-  2. Develop method to get streamer data from Twitch and store
-  3. Step three
+  2. Write out models in actual code
+  3. Set up the express server
+  4. Write out the routes that the API will expose
+  5. Develop method to get streamer data from Twitch
+  6. Store data in database
 ### Server side authentication
   1. 
 ### Server side support for clean URLs
