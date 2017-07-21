@@ -8,6 +8,7 @@ If you're part of the team then feel free to edit this page.
   4. Write out the routes that the API will expose
   5. Develop method to get streamer data from Twitch
   6. Store data in database
+  7. Develop unit/integration tests (in the future this might be done alongside each step)
 ### Server side authentication
   1. 
 ### Server side support for clean URLs
