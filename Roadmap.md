@@ -29,6 +29,6 @@ If you're part of the team then feel free to edit this page.
 ### Create and style real React pages/components
   1. Create all the pages and their routing
   2. Create shared components (i.e., header/footer)
-  3. 
+  3. Create streamer search functionality
 ### Style
   1. 
